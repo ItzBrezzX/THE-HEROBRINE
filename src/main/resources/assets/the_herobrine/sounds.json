@@ -1,0 +1,110 @@
+{
+  "jumpscare": {
+    "subtitle": "subtitles.the_herobrine.jumpscare",
+    "sounds": [
+      "the_herobrine:jumpscare",
+      "the_herobrine:jumpscare2"
+    ]
+  },
+  "static": {
+    "subtitle": "subtitles.the_herobrine.static",
+    "sounds": [
+      "the_herobrine:static"
+    ]
+  },
+  "drone": {
+    "subtitle": "subtitles.the_herobrine.drone",
+    "sounds": [
+      "the_herobrine:drone"
+    ]
+  },
+  "heartbeat": {
+    "subtitle": "subtitles.the_herobrine.heartbeat",
+    "sounds": [
+      "the_herobrine:heartbeat"
+    ]
+  },
+  "knock": {
+    "subtitle": "subtitles.the_herobrine.knock",
+    "sounds": [
+      "the_herobrine:knock"
+    ]
+  },
+  "breath": {
+    "subtitle": "subtitles.the_herobrine.breath",
+    "sounds": [
+      "the_herobrine:breath"
+    ]
+  },
+  "whisper": {
+    "subtitle": "subtitles.the_herobrine.whisper",
+    "sounds": [
+      "the_herobrine:whisper"
+    ]
+  },
+  "scream_far": {
+    "subtitle": "subtitles.the_herobrine.scream_far",
+    "sounds": [
+      "the_herobrine:scream_far"
+    ]
+  },
+  "bell": {
+    "subtitle": "subtitles.the_herobrine.bell",
+    "sounds": [
+      "the_herobrine:bell"
+    ]
+  },
+  "glitch": {
+    "subtitle": "subtitles.the_herobrine.glitch",
+    "sounds": [
+      "the_herobrine:glitch"
+    ]
+  },
+  "omen_calm": {
+    "sounds": [
+      "the_herobrine:omen/calm"
+    ]
+  },
+  "omen_danger": {
+    "sounds": [
+      "the_herobrine:omen/danger"
+    ]
+  },
+  "appear": {
+    "sounds": [
+      "the_herobrine:omen/appear"
+    ]
+  },
+  "cave_sfx": {
+    "sounds": [
+      "the_herobrine:cave/scrape",
+      "the_herobrine:cave/rumble",
+      "the_herobrine:cave/distant_mining",
+      "the_herobrine:cave/whisper",
+      "the_herobrine:cave/growl"
+    ]
+  },
+  "ambience_cave": {
+    "sounds": [
+      "the_herobrine:ambience/cave/1",
+      "the_herobrine:ambience/cave/2",
+      "the_herobrine:ambience/cave/3",
+      "the_herobrine:ambience/cave/4",
+      "the_herobrine:ambience/cave/5"
+    ]
+  },
+  "ambience_surface": {
+    "sounds": [
+      "the_herobrine:ambience/surface/1",
+      "the_herobrine:ambience/surface/2",
+      "the_herobrine:ambience/surface/3"
+    ]
+  },
+  "ambience_house": {
+    "sounds": [
+      "the_herobrine:ambience/house/1",
+      "the_herobrine:ambience/house/2",
+      "the_herobrine:ambience/house/3"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "the_herobrine",
+  "version": "${version}",
+  "name": "The Herobrine",
+  "description": "He was never removed. Horror mod: Herobrine stalks you, vanishes, snuffs your torches, bends time and tears through walls.",
+  "authors": [ "KingBrezz" ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/the_herobrine/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.kingbrezz.herobrine.HerobrineMod" ],
+    "client": [ "com.kingbrezz.herobrine.client.HerobrineClient" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  }
+}
